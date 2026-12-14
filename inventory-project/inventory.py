@@ -14,7 +14,7 @@ def vraag_productnaam():
                     print("Aantal mag niet negatief zijn.")
                     continue
                 return aantal
-           except ValueError:
+            except ValueError:
                print("Voer een geheel getal in.")
  
 
