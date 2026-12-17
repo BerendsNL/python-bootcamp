@@ -1,2 +1,14 @@
-﻿.venv/
+﻿# Python cache
 __pycache__/
+*.pyc
+*.pyo
+
+# Virtuele omgeving
+venv/
+.venv/
+
+# Gevoelige gegevens
+.env
+
+# Visual Studio Code
+.vscode/
