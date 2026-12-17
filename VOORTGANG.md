@@ -95,3 +95,35 @@ Module 13:
 Maak een tweede script dat producten.json leest en de productnamen toont.
 Test wat er gebeurt als het bestand ontbreekt. Vang FileNotFoundError op en gebruik dan een lege
 lijst.
+
+
+Module 14
+
+Leg in je eigen woorden uit wat het verschil is tussen een klasse en een object:
+
+Een class is het voorbeeld voor de object, de object gebruikt de dingen die in de class staan. 
+
+
+Moducle 16
+
+AAA
+
+=
+
+Arrange: Zet de beginsituatie klaar, zoals een lege of gevulde dictionary.
+
+Act: Roep de functie aan die je wilt.
+
+Assert: Controleer of de uitkomst klopt.
+
+
+Module 17
+
+Bespreek wat een endpoint is en welke gegevens je terugverwacht.
+
+Een endpoint is waar je script/programma een verzoek stuurt om bepaalde gegevens op te vragen of te sturen.
+
+Module 18
+
+Hier gestopt. Alles heb ik wel een keer gewijzigd vandaag, en gecommit, gepusht en verwijderd. 
+Volgende stap word het aanleveren, en Tim op de hoogte stellen
