@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "naam": "Laptop",
+        "aantal": 7,
+        "prijs": 799.0
+    },
+    {
+        "id": 2,
+        "naam": "Muis",
+        "aantal": 15,
+        "prijs": 9.99
+    },
+    {
+        "id": 3,
+        "naam": "Toetsenbord",
+        "aantal": 12,
+        "prijs": 14.99
+    },
+    {
+        "id": 4,
+        "naam": "Monitor",
+        "aantal": 5,
+        "prijs": 160.0
+    }
+]
